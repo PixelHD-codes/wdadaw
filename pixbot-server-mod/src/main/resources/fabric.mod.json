@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "pixbot",
+  "version": "${version}",
+  "name": "PixBot PvP Server NPC",
+  "description": "Server-side PvP NPC Bots (bot001) mit Full Self Fighting AI, /hunt-Kompatibilitaet, Loot-Presets und Test-Subject-003 Skin.",
+  "authors": ["Pix Client"],
+  "license": "MIT",
+  "icon": "assets/pixbot/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.example.pixbot.PixBotMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "${minecraft_version}",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
